@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="#000000" aria-hidden="true">
+  <!-- Group of people silhouette -->
+  <circle cx="32" cy="22" r="8" />
+  <circle cx="18" cy="24" r="6" />
+  <circle cx="46" cy="24" r="6" />
+  <circle cx="10" cy="30" r="5" />
+  <circle cx="54" cy="30" r="5" />
+  <path d="M16 52c0-10 32-10 32 0v2H16v-2z" />
+  <path d="M6 54c0-8 16-8 16 0v2H6v-2z" />
+  <path d="M42 54c0-8 16-8 16 0v2H42v-2z" />
+</svg>
